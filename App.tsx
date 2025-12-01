@@ -1,11 +1,11 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import React from 'react';
+import { View, Text, StyleSheet } from 'react-native';
 
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
-      <StatusBar style="auto" />
+      <Text style={styles.text}>Hello World</Text>
+      <Text style={styles.subText}>Calendrier de Ramadan 2025</Text>
     </View>
   );
 }
@@ -13,8 +13,18 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#fff',
+    backgroundColor: '#f5f5f5',
     alignItems: 'center',
     justifyContent: 'center',
+  },
+  text: {
+    fontSize: 28,
+    fontWeight: 'bold',
+    color: '#2E86C1',
+  },
+  subText: {
+    fontSize: 18,
+    marginTop: 10,
+    color: '#5DADE2',
   },
 });
